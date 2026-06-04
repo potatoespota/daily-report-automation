@@ -1,0 +1,8 @@
+{
+    "source_dir": "E:\\",
+    "report_dir": "E:\\",
+    "archive_dir": "E:\\历史报表\\",
+    "source_pattern": "网络故障收集表-*-表单反馈导出_*.xlsx",
+    "report_pattern": "故障报表汇总*.xlsx",
+    "log_file": "运行日志.txt"
+}
